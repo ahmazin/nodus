@@ -43,7 +43,7 @@
   "sideEffects": false,
   "devDependencies": {
     "@nodus-dev/preset-diagrams": "workspace:*",
-    "svgpath": "^2.6.0",
+    "svgpath": "^2.7.0",
     "svgson": "^5.3.1",
     "@nodus-dev/core": "workspace:*"
   },
